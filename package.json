@@ -1,0 +1,13 @@
+{
+  "name": "modern-furniture-website",
+  "version": "1.0.0",
+  "description": "Modern furniture e-commerce website with HTML, CSS, and JavaScript",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build required for static site'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["furniture", "ecommerce", "website", "design"],
+  "author": "",
+  "license": "MIT"
+}
